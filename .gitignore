@@ -1,0 +1,34 @@
+# OS / editor
+.DS_Store
+Thumbs.db
+*.log
+
+# Dependencies / build artifacts
+node_modules/
+
+# Downloaded runtime binaries - installed by native/install.ps1
+native/bin/
+
+# Generated native host launcher and local runtime state
+native/host.cmd
+
+# Local task/status files created by the companion
+*.sidetask.json
+
+# Impeccable scratch, not product source
+.impeccable/cdp-test.js
+.impeccable/cancel-test.js
+.impeccable/download-mp4-test.js
+.impeccable/download-test.js
+.impeccable/ext-info.js
+.impeccable/host-info-test.js
+.impeccable/host-test.js
+.impeccable/open-popup.js
+.impeccable/inspect-popup.js
+.impeccable/tmp-brief.md
+.impeccable/tmp.patch
+.impeccable/review/
+
+# Temporary extension test pages
+extension/_native-test.html
+extension/_native-test.js

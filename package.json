@@ -1,0 +1,17 @@
+{
+  "name": "sidecar-ytdl",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Chrome extension + Node native-messaging companion for downloading the current YouTube video as MP3 or MP4.",
+  "license": "UNLICENSED",
+  "type": "commonjs",
+  "scripts": {
+    "preview": "node scripts/preview-server.js",
+    "icons": "node scripts/make-icons.js",
+    "install:native": "powershell -ExecutionPolicy Bypass -File native/install.ps1",
+    "uninstall:native": "powershell -ExecutionPolicy Bypass -File native/uninstall.ps1"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

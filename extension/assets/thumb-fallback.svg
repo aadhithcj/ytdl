@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" role="img" aria-label="SIDECAR video still unavailable">
+  <rect width="640" height="360" fill="#17130a"/>
+  <rect x="0" y="0" width="640" height="10" fill="#e8b23a"/>
+  <rect x="0" y="350" width="640" height="10" fill="#e8b23a"/>
+  <path d="M0 360 250 0h96L96 360Z" fill="#e8b23a"/>
+  <path d="M310 360 560 0h80L390 360Z" fill="#e8b23a" opacity=".5"/>
+  <rect x="40" y="292" width="180" height="26" fill="#17130a"/>
+  <text x="52" y="311" fill="#e8b23a" font-family="Arial Narrow, Arial, sans-serif" font-size="15" font-weight="700" letter-spacing="3">NO STILL</text>
+</svg>

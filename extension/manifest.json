@@ -1,0 +1,44 @@
+{
+  "manifest_version": 3,
+  "name": "SIDECAR - Local YouTube Downloader",
+  "short_name": "SIDECAR",
+  "version": "0.1.0",
+  "description": "Download the current YouTube video as MP3 or MP4 with a local companion.",
+  "key": "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAjvMjGhl5dS8+MotWWyb83TEGZfOnv3vfKpWs6JQ4T+U69hmId3AIPiePFKNvXgZQM5NesvqzuGEYDYQYj/PZdzziUetBcOQMzrO96HN0EJnkGBsFT4HWZaOoPszdkzDkVg08OX3pS1obFcxMRW5bTVUqbe8pxzrs6pyr3fMVzUc6rt1cPRI/PDV156/TpVq+eSU6f9MPjMVDNcqoxqtBtAubVp7sD5FCCkUsto3pmI23NwVqNP146IPczXbbl4+cLg3I3L7rDtB79BiyIaUOyh4ZXHZ8T3A0cQtqBP5eJMGVhwdySUwTAfLEjzwl+Ttlvc0UNdRzde5t4zn3sbpQoQIDAQAB",
+  "minimum_chrome_version": "116",
+  "permissions": [
+    "activeTab",
+    "tabs",
+    "nativeMessaging",
+    "storage",
+    "downloads"
+  ],
+  "host_permissions": [
+    "https://www.youtube.com/*",
+    "https://music.youtube.com/*",
+    "https://youtu.be/*",
+    "https://i.ytimg.com/*"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "action": {
+    "default_title": "SIDECAR",
+    "default_popup": "popup/popup.html",
+    "default_icon": {
+      "16": "assets/icons/icon16.png",
+      "32": "assets/icons/icon32.png",
+      "48": "assets/icons/icon48.png",
+      "128": "assets/icons/icon128.png"
+    }
+  },
+  "icons": {
+    "16": "assets/icons/icon16.png",
+    "32": "assets/icons/icon32.png",
+    "48": "assets/icons/icon48.png",
+    "128": "assets/icons/icon128.png"
+  },
+  "content_security_policy": {
+    "extension_pages": "script-src 'self'; object-src 'self'; img-src 'self' https://i.ytimg.com https://*.ytimg.com data:; font-src 'self'; style-src 'self';"
+  }
+}
