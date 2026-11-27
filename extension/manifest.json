@@ -8,16 +8,8 @@
   "minimum_chrome_version": "116",
   "permissions": [
     "activeTab",
-    "tabs",
     "nativeMessaging",
-    "storage",
-    "downloads"
-  ],
-  "host_permissions": [
-    "https://www.youtube.com/*",
-    "https://music.youtube.com/*",
-    "https://youtu.be/*",
-    "https://i.ytimg.com/*"
+    "storage"
   ],
   "background": {
     "service_worker": "background.js"
